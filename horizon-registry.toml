@@ -1,7 +1,7 @@
 name = "Atlas"
 summary = "A clone of Xaero's Minimap and World Map: a sharp minimap, a world map of everywhere you've been, and waypoints."
 description = """
-![Atlas in the game](https://raw.githubusercontent.com/MrCloudy2/horizon-atlas/main/docs/images/hero.jpg)
+![Atlas in the game](https://raw.githubusercontent.com/horizon-rust/horizon-atlas/main/docs/images/hero.jpg)
 
 Atlas is meant to be a close copy of Xaero's Minimap and Xaero's World Map for Horizon: the same look, the same keys and the same settings. The minimap, the world map and the waypoints share one map of the world, kept on disk per world, server and dimension.
 
@@ -12,9 +12,9 @@ Atlas is meant to be a close copy of Xaero's Minimap and Xaero's World Map for H
 - **Overlays**: chunk grid, light overlay, slime chunks (with `/atlas seed`).
 - **Settings (Y)**: pages of options with search; `/atlas` sets exact values.
 
-![The minimap, with faces while Tab is held](https://raw.githubusercontent.com/MrCloudy2/horizon-atlas/main/docs/images/minimap-tab.png)
+![The minimap, with faces while Tab is held](https://raw.githubusercontent.com/horizon-rust/horizon-atlas/main/docs/images/minimap-tab.png)
 
-![The world map](https://raw.githubusercontent.com/MrCloudy2/horizon-atlas/main/docs/images/world-map.jpg)
+![The world map](https://raw.githubusercontent.com/horizon-rust/horizon-atlas/main/docs/images/world-map.jpg)
 
 **What it does and doesn't do.** Atlas reads the world your client already has and draws on your screen. It writes only its own folder, `horizon-mods/.horizon-mod-data/atlas/` (settings, waypoints and maps). It opens no network connections. It sends something to the server only when you click Teleport (a `/tp` command, for operators) or Share (a chat message with the waypoint).
 
